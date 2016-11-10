@@ -1,4 +1,4 @@
-This file is located in hidden subfolder named `.sss3`. It contains all the information about directory and file structure.
+This file is located in hidden subfolder named `.sss3`. It is also present in S3 bucket! It contains all the information about directory and file structure. Comparing online and local file gives the user information of what changes have been made since last push/pull.
 
 ```JSON
 {
