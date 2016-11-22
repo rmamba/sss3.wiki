@@ -2,7 +2,9 @@ This file is located in hidden subfolder named `.sss3`. It is also present in S3
 
 ```JSON
 {
- "type": "directory", "name": "directory", "children":[{
+ "type": "directory", 
+ "name": "directory", 
+ "children":[{
       "name": "slika1.bmp", 
       "last_modified_timestamp": 1479727463.4675713, 
       "crc": "0102030405060708", 
