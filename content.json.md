@@ -2,40 +2,46 @@ This file is located in hidden subfolder named `.sss3`. It is also present in S3
 
 ```JSON
 {
- "type": "directory", 
- "name": "directory", 
- "children":[{
-      "name": "slika1.bmp", 
-      "last_modified_timestamp": 1479727463.4675713, 
-      "crc": "0102030405060708", 
-      "created_timestamp": 1479727463.4675713, 
-      "type": "file", 
-      "size": 0
-    }, 
-    {
-      "name": "slika2.bmp", 
-      "last_modified_timestamp": 1479727471.962057, 
-      "crc": "0102030405060709", 
-      "created_timestamp": 1479727463.4675713, 
-      "type": "file", 
-      "size": 0
-     }, 
-     {
-      "type": "directory", 
-      "name": "subfolder1", 
-      "children": [{
-         "type": "directory", 
-         "name": "subfolder2", 
-         "children": [{
-            "name": "slika3.bmp", 
-            "last_modified_timestamp": 1479727499.3746252, 
-            "crc": "0102030405060710", 
-            "created_timestamp": 1479727499.3746252, 
+    "type": "directory", 
+    "name": "directory", 
+    "children": [
+        {
+            "name": "slika1.bmp", 
+            "last_modified_timestamp": 1479727463.4675713, 
+            "crc": "d41d8cd98f00b204e9800998ecf8427e", 
+            "created_timestamp": 1479727463.4675713, 
             "type": "file", 
             "size": 0
-           }]
-       }]
-   }]
+        }, 
+        {
+            "name": "slika2.bmp", 
+            "last_modified_timestamp": 1479727471.962057, 
+            "crc": "d41d8cd98f00b204e9800998ecf8427e", 
+            "created_timestamp": 1479727463.4675713, 
+            "type": "file", 
+            "size": 0
+        }, 
+        {
+            "type": "directory", 
+            "name": "subfolder1", 
+            "children": [
+                {
+                    "type": "directory", 
+                    "name": "subfolder2", 
+                    "children": [
+                        {
+                            "name": "slika3.bmp", 
+                            "last_modified_timestamp": 1479727499.3746252, 
+                            "crc": "d41d8cd98f00b204e9800998ecf8427e", 
+                            "created_timestamp": 1479727499.3746252, 
+                            "type": "file", 
+                            "size": 0
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
 }
 ```
 
